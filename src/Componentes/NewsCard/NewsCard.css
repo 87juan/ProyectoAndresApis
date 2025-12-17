@@ -1,0 +1,31 @@
+.tamañoIM{
+    height: 200px;
+    transform: scale(1);
+}
+.tituloPokemon{
+    padding-top: 7px;
+    padding-bottom: 7px;
+    font-size: 25px;
+    font-weight: 700;
+    text-align: center;
+    background-color: rgb(231, 218, 31);
+    color: black;
+}
+.SeccionImagen{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.card-image-container{
+    background-color: white;
+}
+.card-category-container{
+    border: solid 3px #c44036;
+    background-color: gray;
+}
+.posicionPokedex{
+    display: flex;
+    justify-content: space-around;
+    height: 35px;
+    align-items: center;
+}

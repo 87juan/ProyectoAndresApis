@@ -1,0 +1,14 @@
+.tiposDebiles{
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    background-color: rgb(10, 95, 91);
+    border-radius: 15px;
+    margin-top: 15px;
+    font-weight: 700;
+    text-align: center;
+    /* border: 3px solid #c44036; */
+}
+

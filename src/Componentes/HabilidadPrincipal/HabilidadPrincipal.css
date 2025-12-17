@@ -1,0 +1,26 @@
+.cartaHabilidadTipo{
+    height: 30px;
+    display: flex;
+    width: 100%;
+}
+.cartaHabilidadTipo div{
+    width: 100%;
+    border-left: 3px solid #c44036;
+    height: 40px;
+    align-content: center;
+}
+
+.cartaHabilidadTipoNomber{
+    display: flex;
+    width: 100%;
+}
+.cartaHabilidadTipoNomber div{
+    width: 100%;
+    border-left: 3px solid #c44036;
+    font-size: x-large;
+}
+.lineaSeparadora{
+    width: 100%;
+    height: 5px;
+    background-color: #c44036;
+}

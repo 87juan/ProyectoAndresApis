@@ -1,0 +1,342 @@
+body{
+  background-color:#c41e3a !important;
+}
+#root {
+  width: 55%;
+  text-align: center;
+  margin: auto;
+  padding-left: 40px;
+  padding-right: 40px;
+  background-color: #4ce0f3;
+  position: relative;
+  border: solid 20px #dddfde;
+  padding-top: 30px;
+}
+
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+.tarjetaPokemon{
+  width: 400px;
+  background-color: #3678c4;
+  border: solid 10px #c44036;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  color: #e4ff6d;
+  font-weight: 600;
+}
+.fuerteContra{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  border-bottom: solid 5px #c44036;
+}
+.fuerteContra div{
+  margin-right: 5px;
+  margin-bottom: 5px;
+}
+.versiones{
+  display: flex;
+  justify-content: center;
+  border-bottom: solid 5px #c44036;
+}
+.versiones :first-child{
+  border-right: solid 5px #c44036;
+}
+.versiones div{
+  width: 45%;
+}
+.seccionPokemon{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.tituloFuerteContra{
+  border-bottom: solid 5px #c44036;
+}
+
+.botonSaberMas{
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+
+.decoracionDerecha{
+  padding-top: 100px;
+  position: fixed;
+  top: 120px;
+  border: solid 3px black;
+  right: 20px;
+  height: 40em;
+  width: 20%;
+  display: block;
+  justify-items: center;
+}
+
+.cajaNegra{
+  width: 80%;
+  height: 100px;
+  background-color: rgb(56, 50, 50);
+}
+
+.SeccionBotones{
+  background-color: #888;
+  width: 80%;
+  height: 60px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.SeccionBotones div{
+  width: 20%;
+  height: 30px;
+  border: solid 1px rgb(0, 0, 0);
+  background-color: rgb(64, 195, 235);
+}
+.secionMiniBotonesLaterales{
+  margin-top: 10px;
+  height: 10px;
+  width: 80%;
+  display: flex;
+  justify-content: end;
+}
+
+.secionMiniBotonesLaterales >div{
+  height: 100%;
+  width: 30%;
+  background-color: rgb(0, 0, 0);
+  border-radius: 15px;
+}
+
+.secionMiniBotonesLaterales >:first-child{
+  margin-right: 5px;
+}
+
+.seccion3{
+  height: 50px;
+  width: 80%;
+  display: flex;
+  margin-top: 20px;
+  justify-content: space-between;
+}
+
+.seccion3>:first-child{
+  display:flex ;
+  height: 100%;
+  width: 60%;
+}
+
+.seccion3>:first-child>div{
+  width: 50%;
+  background-color: #dddfde;
+  border: solid 2px black;
+}
+
+.seccion3>:last-child{
+  position: relative;
+  height: 100%;
+  width: 18%;
+  background-color: #959728;
+  border-radius: 100%;
+}
+
+
+.seccion3>:last-child>div{
+  height: 50%;
+  width: 50%;
+  z-index: 1000;
+  background-color: #e4ff6d;
+  border-radius: 100%;
+  top: 7px;
+  left: 8px;
+  position: absolute;
+  filter: blur(3px);
+}
+
+.botones{
+  margin-top: 20px;
+  height: 230px;
+  width: 80%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding-top: 10px;
+}
+
+.botones >div{
+  border-radius: 20px;
+  width: 25%;
+  height: 15%;
+  margin-left: 10px;
+  background-color: #8b7f0f;
+  position: relative;
+}
+
+.botones>div>div{
+  border-radius: 20px;
+  width: 60%;
+  height: 80%;
+  background-color: #e4ff6d;
+  position: absolute;
+  z-index: 100;
+  top: 4px;
+  left: 15px;
+  filter: blur(3px);
+}
+
+.seccionBotoncitosColores{
+  position: fixed;
+  display: block;
+  justify-items: right;
+  align-content: end;
+  height: 53em;
+  width: 15%;
+  border: solid 3px black;
+  z-index: 10000;
+  left: 25px;
+  top: 50px;
+  border-bottom-left-radius: 50px;
+  border-top-left-radius: 50px;
+}
+
+.seccionBotoncitosColores >div{
+  margin-bottom: 40px;
+  width: 90px;
+  height: 90px;
+  border-radius: 100%;
+  margin-right: 40px;
+}
+
+.seccionBotoncitosColores >div:last-child{
+  position: relative;
+  width: 150px;
+  height: 150px;
+  background-color: #69d4ff;
+  border-radius: 100%;
+  border: solid 10px #dddfde;
+}
+
+.seccionBotoncitosColores >div:last-child>:first-child{
+  position: absolute;
+  width: 90px;
+  height: 90px;
+  background-color: #1b779b;
+  border-radius: 100%;
+  top: 10px;
+  left: 20px;
+}
+
+.seccionBotoncitosColores >div:last-child>:last-child{
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  background-color: #d8f4ff;
+  border-radius: 100%;
+  bottom: 10px;
+  left: 30px;
+}
+
+.rojo{
+  position: relative;
+  background-color: #ff6969;
+  border-radius: 100%;
+  border: solid 4px #dddfde;
+}
+.rojo >:first-child{
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background-color: #9b1b1b;
+  border-radius: 100%;
+  top: 10px;
+  left: 20px;
+}
+
+.rojo >:last-child{
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  background-color: #ffe0d8;
+  border-radius: 100%;
+  bottom: 15px;
+  left: 10px;
+}
+
+
+
+.amarillo{
+  position: relative;
+  background-color: #f6ff7a;
+  border-radius: 100%;
+  border: solid 4px #dddfde;
+}
+.amarillo >:first-child{
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background-color: #b8bb19;
+  border-radius: 100%;
+  top: 10px;
+  left: 20px;
+}
+
+.amarillo >:last-child{
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  background-color: #fcffd8;
+  border-radius: 100%;
+  bottom: 30px;
+  left: 25px;
+}
+
+.verde{
+  position: relative;
+  background-color: #9cff62;
+  border-radius: 100%;
+  border: solid 4px #dddfde;
+}
+.verde >:first-child{
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background-color: #19bb21;
+  border-radius: 100%;
+  top: 10px;
+  left: 20px;
+}
+
+.verde >:last-child{
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  background-color: #d8ffdd;
+  border-radius: 100%;
+  bottom: 2px;
+  left: 40px;
+}
